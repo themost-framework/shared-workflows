@@ -5,7 +5,7 @@ on:
 
 jobs:
   mirror:
-    if: ${{ !github.event.repository.fork }}
+    if: ${{ github.repository_owner == 'themost-framework' && !github.event.repository.fork }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
